@@ -3,155 +3,276 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home|Teppei Yamaguchi</title>
-<meta name="description" content="愛媛大学工学部 自然言語処理研究室 B4、山口哲平のポートフォリオサイトです。">
-<meta property="og:title" content="Home|Teppei Yamaguchi">
-<meta property="og:description" content="愛媛大学工学部 自然言語処理研究室 B4 のポートフォリオ">
+<title>山口 哲平 | Teppei Yamaguchi</title>
+<meta name="description" content="愛媛大学で自然言語処理を研究する山口哲平のホームページ。研究業績、受賞歴、資格、活動と、つくった作品を紹介しています。">
+<meta property="og:title" content="山口 哲平 | Teppei Yamaguchi">
+<meta property="og:description" content="自然言語処理の研究と、ブラウザで遊べるゲームやAIアプリ。">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141414'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' text-anchor='middle' fill='%23fff'%3EYT%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://yamaguchiteppei.github.io/homepage/">
+<meta property="og:image" content="https://yamaguchiteppei.github.io/homepage/images/works/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ffc62e'/%3E%3Cg fill='%2314204d'%3E%3Ccircle cx='11' cy='13' r='2.2'/%3E%3Ccircle cx='21' cy='13' r='2.2'/%3E%3C/g%3E%3Cpath d='M9 19q7 7 14 0' fill='none' stroke='%2314204d' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>
 (function(){var d=document.documentElement,q=new URLSearchParams(location.search).get('lang'),s,th;
 try{s=localStorage.getItem('lang');th=localStorage.getItem('theme')}catch(e){}
 var l=q||s;if(l==='en'||l==='ja')d.lang=l;
-if(!th&&matchMedia('(prefers-color-scheme: dark)').matches)th='dark';
+if(!th&&!d.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches)th='dark';
 if(th)d.dataset.theme=th;d.classList.add('js')})();
 </script>
 </head>
 <body id="home">
-<div class="progress" aria-hidden="true"></div>
-<header class="site-header">
-  <a class="logo" href="#home">Teppei Yamaguchi</a>
-  <nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#research">Research</a><a href="#awards">Awards</a><a href="#projects">Projects</a><a href="#history">Activities</a><a href="#contact">Contact</a></nav>
+<a class="skip" href="#main"><span class="ja" lang="ja">本文へ移動</span><span class="en" lang="en">Skip to content</span></a>
+<header>
+  <a class="logo" href="#home"><span class="ja" lang="ja">山口 哲平</span><span class="en" lang="en">Teppei Yamaguchi</span></a>
+  <nav id="nav" aria-label="Main"><a href="#about"><span class="ja" lang="ja">プロフィール</span><span class="en" lang="en">About</span></a><a href="#research"><span class="ja" lang="ja">研究</span><span class="en" lang="en">Research</span></a><a href="#awards"><span class="ja" lang="ja">受賞</span><span class="en" lang="en">Awards</span></a><a href="#certs"><span class="ja" lang="ja">資格</span><span class="en" lang="en">Certifications</span></a><a href="#activities"><span class="ja" lang="ja">活動</span><span class="en" lang="en">Activities</span></a><a href="#works"><span class="ja" lang="ja">作品</span><span class="en" lang="en">Works</span></a><a href="#contact"><span class="ja" lang="ja">連絡先</span><span class="en" lang="en">Contact</span></a></nav>
   <div class="tools">
-    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" aria-pressed="true">JA</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
-    <button type="button" class="theme" aria-label="Dark mode" aria-pressed="false">◐</button>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" aria-pressed="true" aria-label="日本語">JA</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+    <button type="button" class="theme" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
     <button type="button" class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
   </div>
 </header>
-<main>
+<main id="main">
   <section class="hero">
-    <canvas aria-hidden="true"></canvas>
-    <div class="wrap hero-grid">
+    <div class="wrap">
+      <div class="intro">
+        <h1><span class="ja" lang="ja">山口<br>哲平</span><span class="en" lang="en">Teppei<br>Yamaguchi</span></h1>
+        <p class="lead"><span class="ja" lang="ja">愛媛大学で自然言語処理を研究しています。ニュース記事を読んだ人が、どんな感情を抱くのか。その分布を推定することに取り組んでいます。</span><span class="en" lang="en">I research natural language processing at Ehime University, working toward estimating the range of emotions readers feel when they read the news.</span></p>
+        <p class="vision"><span class="ja" lang="ja">将来は、ことばを扱うAIの技術を、実際に使われる仕組みにして届けたいと考えています。現場の困りごとの本質をつかみ、解決までやりきる。そして、便利になった先で幸せを感じる人を一人でも増やすことが目標です。</span><span class="en" lang="en">I want to turn language AI into tools people actually use: to grasp the real problem on the ground, see it through to a solution, and help more people feel happy in the life it makes easier.</span></p>
+        <p class="cta"><a class="btn solid" href="#research"><span class="ja" lang="ja">研究を見る</span><span class="en" lang="en">See my research</span></a><a class="btn" href="#awards"><span class="ja" lang="ja">受賞を見る</span><span class="en" lang="en">See my awards</span></a></p>
+      </div>
+      <div class="stage" data-start="crowd" data-tour="chart,crowd">
+        <canvas role="img" aria-label="100 small faces, each with a different feeling"></canvas>
+        <p class="caption" aria-live="polite"></p>
+        <div class="shapes" role="group" aria-label="Arrange"><button type="button" data-shape="crowd" aria-pressed="true"><span class="ja" lang="ja">100人の読者</span><span class="en" lang="en">100 readers</span></button><button type="button" data-shape="chart" aria-pressed="false"><span class="ja" lang="ja">感情ごとに並べる</span><span class="en" lang="en">Sort by feeling</span></button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <img src="images/profile.jpg" width="660" height="825" alt="山口 哲平の写真" id="portrait">
       <div>
-        <h1><span>TEPPEI</span> <span>YAMAGUCHI</span></h1>
-        <p class="role"><span class="typed">Natural Language Processing</span></p>
-        <p class="name-ja"><span class="ja" lang="ja">山口 哲平</span><span class="en" lang="en">Ehime University, Japan</span></p>
-        <p class="links"><a class="btn solid" href="#research"><span class="ja" lang="ja">研究業績を見る</span><span class="en" lang="en">View research</span></a>
-        <a class="btn" href="#contact"><span class="ja" lang="ja">連絡する</span><span class="en" lang="en">Contact me</span></a>
-        <a class="btn" href="https://sites.google.com/view/ehime-nlp/" target="_blank" rel="noopener">NLP Lab ↗</a></p>
+        <h2><span class="ja" lang="ja">プロフィール</span><span class="en" lang="en">About</span></h2>
+        <p class="lead"><span class="ja" lang="ja">愛媛大学工学部工学科 応用情報工学コースの学部4年生です。<a href="https://sites.google.com/view/ehime-nlp/" target="_blank" rel="noopener">自然言語処理研究室</a>に所属しています。</span><span class="en" lang="en">I am a fourth-year undergraduate in Applied Information Engineering at Ehime University, and a member of the <a href="https://sites.google.com/view/ehime-nlp/" target="_blank" rel="noopener">Natural Language Processing Laboratory</a>.</span></p>
+        <p><span class="ja" lang="ja">研究のほか、Webアプリケーションの開発、インドネシアへの交換留学、海外ビジネス実践プログラムなどにも挑戦してきました。</span><span class="en" lang="en">Alongside research, I have developed web applications, studied in Indonesia as an exchange student, and joined an overseas business program.</span></p>
       </div>
-      <figure class="photo"><img src="images/profile.jpg" width="660" height="825" alt="山口 哲平の写真"></figure>
     </div>
   </section>
-  <section id="about" class="section wrap">
-    <h2 class="reveal">About<small class="ja" lang="ja">自己紹介</small></h2>
-    <div class="body">
-      <div class="reveal">
-      <p class="lead"><span class="ja" lang="ja">愛媛大学工学部工学科 応用情報工学コースの学部4年生です。<a href="https://sites.google.com/view/ehime-nlp/" target="_blank" rel="noopener">自然言語処理研究室</a>に所属しています。</span><span class="en" lang="en">I am a fourth-year undergraduate in the Applied Information Engineering course at the Faculty of Engineering, Ehime University, and a member of the <a href="https://sites.google.com/view/ehime-nlp/" target="_blank" rel="noopener">Natural Language Processing Laboratory</a>.</span></p>
-      <p><span class="ja" lang="ja">ニュース記事に対する読者感情分布の推定に向けた研究に取り組んでいます。研究のほか、Webアプリケーションの開発、インドネシアへの交換留学、海外ビジネス実践プログラムなどにも挑戦してきました。</span><span class="en" lang="en">My research works toward estimating the distribution of readers' emotions in response to news articles. I have also developed a web application, studied in Indonesia as an exchange student, and joined an overseas business program.</span></p>
+
+  <section id="research">
+    <div class="wrap">
+      <h2><span class="ja" lang="ja">研究</span><span class="en" lang="en">Research</span></h2>
+      <div class="paper">
+        <article>
+          <h3><span class="ja" lang="ja">ニュース記事に対する読者感情分布の推定に向けて</span><span class="en" lang="en">Toward Estimating Reader Emotion Distributions for News Articles <small>(translated title; in Japanese)</small></span></h3>
+          <p lang="ja"><strong>山口 哲平</strong>, 花房 健太郎, 近藤 里咲, 梶原 智之, 早志 英朗, 中島 悠太, 長原 一．</p>
+          <p class="venue"><span class="ja" lang="ja">国内会議：NLP若手の会第21回シンポジウム（YANS2026）, August 2026．</span><span class="en" lang="en">Domestic conference: The 21st Symposium of the Young Researcher Association for NLP Studies (YANS2026), August 2026.</span></p>
+        </article>
       </div>
-      <dl class="profile reveal">
-        <div><dt>Name</dt><dd><span class="ja" lang="ja">山口 哲平（Yamaguchi Teppei）</span><span class="en" lang="en">Teppei Yamaguchi</span></dd></div>
-        <div><dt>Affiliation</dt><dd><span class="ja" lang="ja">愛媛大学工学部工学科 応用情報工学コース<br>自然言語処理研究室 B4</span><span class="en" lang="en">Applied Information Engineering, Faculty of Engineering, Ehime University<br>Natural Language Processing Laboratory (B4)</span></dd></div>
-        <div><dt>Email</dt><dd><a href="mailto:yamaguchi@ai.cs.ehime-u.ac.jp">yamaguchi@ai.cs.ehime-u.ac.jp</a></dd></div>
-      </dl>
-    </div>
-  </section>
-  <section id="research" class="section wrap">
-    <h2 class="reveal">Research<small class="ja" lang="ja">研究業績</small></h2>
-    <div class="body">
-      <h3><span class="ja" lang="ja">国内会議</span><span class="en" lang="en">Domestic Conference</span></h3>
-      <article class="card reveal">
-        <p class="tag">YANS2026 ・ August 2026</p>
-        <h4><span class="ja" lang="ja">ニュース記事に対する読者感情分布の推定に向けて</span><span class="en" lang="en">Toward Estimating Reader Emotion Distributions for News Articles <em>(translated title; in Japanese)</em></span></h4>
-        <p lang="ja"><strong>山口 哲平</strong>, 花房 健太郎, 近藤 里咲, 梶原 智之, 早志 英朗, 中島 悠太, 長原 一．</p>
-        <p class="sub"><span class="ja" lang="ja">NLP若手の会第21回シンポジウム（YANS2026）, August 2026．</span><span class="en" lang="en">The 21st Symposium of the Young Researcher Association for NLP Studies (YANS2026), August 2026.</span></p>
-      </article>
-    </div>
-  </section>
-  <section id="awards" class="section wrap">
-    <h2 class="reveal">Awards<small class="ja" lang="ja">受賞</small></h2>
-    <div class="body">
-      <article class="card reveal">
-        <p class="tag">YANS2026 ・ August 2026</p>
-        <h4><span class="ja" lang="ja">NLP若手の会第21回シンポジウム（YANS2026）YANS委員特別賞</span><span class="en" lang="en">YANS Committee Special Award, YANS2026</span></h4>
-        <p lang="ja"><strong>山口哲平</strong>, 田代勇希, 蛇谷祐人, 山田美優, Lee JungHoon, 吉田希世．</p>
-        <p class="sub"><span class="ja" lang="ja">第21回言語処理若手シンポジウム ハッカソン ICL部門． NLP若手の会第21回シンポジウム (YANS2026), August 2026．</span><span class="en" lang="en">Hackathon, ICL track. The 21st Symposium of the Young Researcher Association for NLP Studies (YANS2026), August 2026.</span></p>
-      </article>
-    </div>
-  </section>
-  <section id="projects" class="section wrap">
-    <h2 class="reveal">Projects<small class="ja" lang="ja">開発</small></h2>
-    <div class="body">
-      <article class="project card reveal">
-        <div class="demo">
-          <div class="seats"><button type="button" aria-pressed="false" aria-label="Seat 1"></button><button type="button" aria-pressed="true" aria-label="Seat 2"></button><button type="button" aria-pressed="false" aria-label="Seat 3"></button><button type="button" aria-pressed="false" aria-label="Seat 4"></button><button type="button" aria-pressed="true" aria-label="Seat 5"></button><button type="button" aria-pressed="false" aria-label="Seat 6"></button><button type="button" aria-pressed="true" aria-label="Seat 7"></button><button type="button" aria-pressed="false" aria-label="Seat 8"></button><button type="button" aria-pressed="false" aria-label="Seat 9"></button><button type="button" aria-pressed="true" aria-label="Seat 10"></button><button type="button" aria-pressed="false" aria-label="Seat 11"></button><button type="button" aria-pressed="false" aria-label="Seat 12"></button></div>
-          <p aria-live="polite"><span class="ja" lang="ja">空席</span><span class="en" lang="en">Available</span> <b class="free">8</b> / 12</p>
-          <small><span class="ja" lang="ja">イメージ（実際の画面ではありません）。席を押せます。</span><span class="en" lang="en">Illustration only, not the actual system. Tap a seat.</span></small>
-        </div>
+      <div class="related">
+        <a href="https://yamaguchiteppei.github.io/Emotion_Prediction_from_NewsArticles/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/emotion.webp" width="900" height="563" alt="" loading="lazy"></a>
         <div>
-          <p class="tag">Web Application</p>
-          <h4><span class="ja" lang="ja">四国電力座席管理システム</span><span class="en" lang="en">Seat Management System for Shikoku Electric Power</span></h4>
-          <p><span class="ja" lang="ja">フリーアドレス環境における社員の座席利用状況の可視化・予約管理を行うWebアプリケーションの開発</span><span class="en" lang="en">Development of a web application that visualizes employees' seat usage and manages reservations in a free-address (hot-desking) office.</span></p>
+          <h3><span class="ja" lang="ja">読者100人の気持ちを推測するアプリ</span><span class="en" lang="en">An app that guesses how 100 readers feel</span></h3>
+          <p><span class="ja" lang="ja">ニュース記事を入力すると、読者100人が抱く感情の内訳をLLMが推測します。「見本を見る」を押せば、結果の例をすぐに見られます。</span><span class="en" lang="en">Paste a news article and an LLM estimates how 100 readers would feel about it. A built-in sample shows what the result looks like.</span></p>
+          <p class="cta"><a class="btn" href="https://yamaguchiteppei.github.io/Emotion_Prediction_from_NewsArticles/" target="_blank" rel="noopener"><span class="ja" lang="ja">アプリをひらく</span><span class="en" lang="en">Open the app</span></a></p>
         </div>
-      </article>
+      </div>
     </div>
   </section>
-  <section id="skills" class="section wrap">
-    <h2 class="reveal">Certifications<small class="ja" lang="ja">資格</small></h2>
-    <div class="body">
-      <ul class="rows">
-        <li class="reveal"><span class="ja" lang="ja">生成AIパスポート</span><span class="en" lang="en">Generative AI Passport</span></li>
-        <li class="reveal"><span class="ja" lang="ja">基本情報技術者試験</span><span class="en" lang="en">Fundamental Information Technology Engineer Examination</span></li>
-        <li class="reveal"><div>TOEIC L&amp;R Test <b class="count" data-to="775">775</b><span class="ja" lang="ja">点</span><span class="en" lang="en"></span></div><span>Listening 390 / Reading 385</span></li>
-      </ul>
-    </div>
-  </section>
-  <section id="programs" class="section wrap">
-    <h2 class="reveal">Programs<small class="ja" lang="ja">留学・プログラム</small></h2>
-    <div class="body">
-      <article class="card reveal">
-        <h4><span class="ja" lang="ja">インドネシア・ハサヌディン大学への交換留学</span><span class="en" lang="en">Exchange Study at Hasanuddin University, Indonesia</span></h4>
-        <p><span class="ja" lang="ja">愛媛大学 <a href="https://aac.isc.ehime-u.ac.jp/academic-exchange-with-indonesia/" target="_blank" rel="noopener">SUIJI（Six-University Initiative Japan Indonesia）プログラム</a>を通じて、愛媛県とインドネシアの農村・漁村地域における地域活性化に貢献。</span><span class="en" lang="en">Through Ehime University's <a href="https://aac.isc.ehime-u.ac.jp/academic-exchange-with-indonesia/" target="_blank" rel="noopener">SUIJI (Six-University Initiative Japan Indonesia) program</a>, contributed to revitalizing farming and fishing communities in Ehime and Indonesia.</span></p>
-      </article>
-      <article class="card reveal">
-        <h4><a href="https://els.opar.ehime-u.ac.jp/" target="_blank" rel="noopener"><span class="ja" lang="ja">愛媛大学リーダーズスクール</span><span class="en" lang="en">Ehime University Leaders School</span></a></h4>
-        <p><span class="ja" lang="ja">第29期修了生</span><span class="en" lang="en">Completed as a member of the 29th cohort</span></p>
-      </article>
-    </div>
-  </section>
-  <section id="history" class="section wrap">
-    <h2 class="reveal">Activities<small class="ja" lang="ja">活動実績・その他</small></h2>
-    <div class="body">
-      <ol class="timeline">
-        <li class="reveal"><span class="date"><span class="ja" lang="ja">2026年6月</span><span class="en" lang="en">Jun 2026</span></span><p><span class="ja" lang="ja">愛媛大学工学部工学科応用情報工学コース　3年次　優秀学生</span><span class="en" lang="en">Outstanding Student (3rd year), Applied Information Engineering, Ehime University</span></p></li>
-        <li class="reveal"><span class="date"><span class="ja" lang="ja">2025年10月</span><span class="en" lang="en">Oct 2025</span></span><p><span class="ja" lang="ja"><a href="https://www.kansai.meti.go.jp/2tokkyo/contest/idea_contest_entry2025.html" target="_blank" rel="noopener">知財ビジネスアイデア学生コンテスト</a>（大阪・関西万博会場）<br>ファイナリストに選定　敢闘賞</span><span class="en" lang="en"><a href="https://www.kansai.meti.go.jp/2tokkyo/contest/idea_contest_entry2025.html" target="_blank" rel="noopener">IP Business Idea Student Contest</a> (held at the Expo 2025 Osaka, Kansai venue)<br>Selected as a finalist; Fighting Spirit Award</span></p></li>
-        <li class="reveal"><span class="date"><span class="ja" lang="ja">2025年7月</span><span class="en" lang="en">Jul 2025</span></span><p><a href="https://www.cs.ehime-u.ac.jp/%E5%9C%A8%E5%AD%A6%E7%94%9F%E3%81%AE%E6%96%B9/%E5%84%AA%E7%A7%80%E5%AD%A6%E7%94%9F%E8%A1%A8%E5%BD%B0%E5%88%B6%E5%BA%A6-2/" target="_blank" rel="noopener"><span class="ja" lang="ja">愛媛大学工学部工学科応用情報工学コース 1~2年次　最優秀学生</span><span class="en" lang="en">Top Student (1st–2nd years), Applied Information Engineering, Ehime University</span></a></p></li>
-        <li class="reveal"><span class="date"><span class="ja" lang="ja">2025年3月</span><span class="en" lang="en">Mar 2025</span></span><p><span class="ja" lang="ja">海外ビジネス実践プログラム<a href="https://mushashugyo.jp/" target="_blank" rel="noopener">「武者修行プログラム」2025春セブターム</a> 売上特別賞受賞</span><span class="en" lang="en">Special Sales Award, overseas business program <a href="https://mushashugyo.jp/" target="_blank" rel="noopener">“Musha Shugyo”</a> (Cebu, Spring 2025)</span></p></li>
-        <li class="reveal"><span class="date"><span class="ja" lang="ja">2023年3月</span><span class="en" lang="en">Mar 2023</span></span><p><span class="ja" lang="ja">兵庫県西宮市立西宮高等学校 卒業</span><span class="en" lang="en">Graduated from Nishinomiya Municipal Nishinomiya High School, Hyogo</span></p></li>
+
+  <section id="awards">
+    <div class="wrap">
+      <h2><span class="ja" lang="ja">受賞</span><span class="en" lang="en">Awards</span></h2>
+      <ol class="awards">
+        <li><b><span class="ja" lang="ja">2026年8月</span><span class="en" lang="en">Aug 2026</span></b><div><h3><span class="ja" lang="ja">NLP若手の会 第21回シンポジウム（YANS2026） YANS委員特別賞</span><span class="en" lang="en">YANS Committee Special Award at YANS2026</span></h3><p><span class="ja" lang="ja">第21回言語処理若手シンポジウム ハッカソン ICL部門</span><span class="en" lang="en">Hackathon, ICL track. The 21st Symposium of the Young Researcher Association for NLP Studies</span><br><span lang="ja"><strong>山口 哲平</strong>, 田代 勇希, 蛇谷 祐人, 山田 美優, Lee JungHoon, 吉田 希世．</span></p></div></li>
+        <li><b><span class="ja" lang="ja">2026年6月</span><span class="en" lang="en">Jun 2026</span></b><div><h3><span class="ja" lang="ja">愛媛大学 応用情報工学コース 3年次 優秀学生</span><span class="en" lang="en">Outstanding Student (3rd year) of Applied Information Engineering, Ehime University</span></h3><p><span class="ja" lang="ja">愛媛大学工学部工学科</span><span class="en" lang="en">Faculty of Engineering, Ehime University</span></p></div></li>
+        <li><b><span class="ja" lang="ja">2025年10月</span><span class="en" lang="en">Oct 2025</span></b><div><h3><span class="ja" lang="ja">知財ビジネスアイデア学生コンテスト 敢闘賞</span><span class="en" lang="en">Fighting Spirit Award at the IP Business Idea Student Contest</span></h3><p><span class="ja" lang="ja"><a href="https://www.kansai.meti.go.jp/2tokkyo/contest/idea_contest_entry2025.html" target="_blank" rel="noopener">令和7年度 知財ビジネスアイデア学生コンテスト</a>（大阪・関西万博会場）ファイナリスト</span><span class="en" lang="en">Finalist, <a href="https://www.kansai.meti.go.jp/2tokkyo/contest/idea_contest_entry2025.html" target="_blank" rel="noopener">IP Business Idea Student Contest 2025</a> (Expo 2025 Osaka, Kansai venue)</span></p></div></li>
+        <li><b><span class="ja" lang="ja">2025年7月</span><span class="en" lang="en">Jul 2025</span></b><div><h3><span class="ja" lang="ja">愛媛大学 応用情報工学コース 1〜2年次 最優秀学生</span><span class="en" lang="en">Top Student (1st and 2nd years) of Applied Information Engineering, Ehime University</span></h3><p><a href="https://www.cs.ehime-u.ac.jp/%E5%9C%A8%E5%AD%A6%E7%94%9F%E3%81%AE%E6%96%B9/%E5%84%AA%E7%A7%80%E5%AD%A6%E7%94%9F%E8%A1%A8%E5%BD%B0%E5%88%B6%E5%BA%A6-2/" target="_blank" rel="noopener"><span class="ja" lang="ja">愛媛大学工学部工学科</span><span class="en" lang="en">Faculty of Engineering, Ehime University</span></a></p></div></li>
+        <li><b><span class="ja" lang="ja">2025年3月</span><span class="en" lang="en">Mar 2025</span></b><div><h3><span class="ja" lang="ja">武者修行プログラム 売上特別賞</span><span class="en" lang="en">Special Sales Award in the Musha Shugyo Program</span></h3><p><span class="ja" lang="ja">海外ビジネス実践プログラム<a href="https://mushashugyo.jp/" target="_blank" rel="noopener">「武者修行プログラム」2025春セブターム</a></span><span class="en" lang="en">Overseas business program <a href="https://mushashugyo.jp/" target="_blank" rel="noopener">“Musha Shugyo”</a> (Cebu, Spring 2025)</span></p></div></li>
       </ol>
     </div>
   </section>
-  <section id="contact" class="contact">
-    <div class="marquee" aria-hidden="true">
-      <div>
-        <span>GET IN TOUCH — GET IN TOUCH — GET IN TOUCH — GET IN TOUCH — </span><span>GET IN TOUCH — GET IN TOUCH — GET IN TOUCH — GET IN TOUCH — </span>
+
+  <section id="certs">
+    <div class="wrap">
+      <h2><span class="ja" lang="ja">資格</span><span class="en" lang="en">Certifications</span></h2>
+      <ul class="certs">
+        <li><h3><span class="ja" lang="ja">基本情報技術者試験</span><span class="en" lang="en">Fundamental Information Technology Engineer Examination</span></h3></li>
+        <li><h3><span class="ja" lang="ja">生成AIパスポート</span><span class="en" lang="en">Generative AI Passport</span></h3></li>
+        <li><h3>TOEIC L&amp;R Test <span class="ja" lang="ja">775点</span><span class="en" lang="en">775</span></h3><p>Listening 390, Reading 385</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="activities">
+    <div class="wrap">
+      <h2><span class="ja" lang="ja">活動</span><span class="en" lang="en">Activities</span></h2>
+      <div class="acts">
+        <div>
+          <h3><span class="ja" lang="ja">インドネシア・ハサヌディン大学への交換留学</span><span class="en" lang="en">Exchange study at Hasanuddin University, Indonesia</span></h3>
+          <p><span class="ja" lang="ja">愛媛大学 <a href="https://aac.isc.ehime-u.ac.jp/academic-exchange-with-indonesia/" target="_blank" rel="noopener">SUIJI（Six-University Initiative Japan Indonesia）プログラム</a>を通じて、愛媛県とインドネシアの農村・漁村地域における地域活性化に貢献。</span><span class="en" lang="en">Through Ehime University's <a href="https://aac.isc.ehime-u.ac.jp/academic-exchange-with-indonesia/" target="_blank" rel="noopener">SUIJI (Six-University Initiative Japan Indonesia) program</a>, contributed to revitalizing farming and fishing communities in Ehime and Indonesia.</span></p>
+        </div>
+        <div>
+          <h3><a href="https://els.opar.ehime-u.ac.jp/" target="_blank" rel="noopener"><span class="ja" lang="ja">愛媛大学リーダーズスクール</span><span class="en" lang="en">Ehime University Leaders School</span></a></h3>
+          <p><span class="ja" lang="ja">第29期修了生</span><span class="en" lang="en">Completed as a member of the 29th cohort</span></p>
+        </div>
+        <div>
+          <h3><span class="ja" lang="ja">兵庫県西宮市立西宮高等学校 卒業</span><span class="en" lang="en">Graduated from Nishinomiya Municipal Nishinomiya High School, Hyogo</span></h3>
+          <p><span class="ja" lang="ja">2023年3月</span><span class="en" lang="en">March 2023</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="works-top">
+      <div class="wrap">
+        <div>
+          <h2><span class="ja" lang="ja">作品</span><span class="en" lang="en">Works</span></h2>
+          <p class="lead"><span class="ja" lang="ja">ブラウザで動くゲームやアプリをつくっています。インストールはいりません。AIを使う作品の一部は、APIキーの入力が必要です。</span><span class="en" lang="en">I build games and apps that run in your browser, with nothing to install. Some of the AI apps ask for your own API key.</span></p>
+        </div>
+        <div class="stage" data-start="plane" data-tour="hole,planet,liar,plane">
+          <canvas role="img" aria-label="100 small faces gathered into the shapes of my works"></canvas>
+          <p class="caption" aria-live="polite"></p>
+          <div class="shapes" role="group" aria-label="Shapes"><button type="button" data-shape="plane" aria-pressed="true"><span class="ja" lang="ja">そらみち</span><span class="en" lang="en">Soramichi</span></button><button type="button" data-shape="hole" aria-pressed="false"><span class="ja" lang="ja">喰星</span><span class="en" lang="en">Kuiboshi</span></button><button type="button" data-shape="planet" aria-pressed="false"><span class="ja" lang="ja">ことだま天文台</span><span class="en" lang="en">Kotodama</span></button><button type="button" data-shape="liar" aria-pressed="false"><span class="ja" lang="ja">ウソつきは誰だ</span><span class="en" lang="en">The Liar</span></button></div>
+        </div>
       </div>
     </div>
     <div class="wrap">
-      <h2 class="sr-only">Contact</h2>
+      <div class="filter" role="group" aria-label="Filter"><button type="button" data-kind="all" aria-pressed="true"><span class="ja" lang="ja">すべて</span><span class="en" lang="en">All</span></button><button type="button" data-kind="game" aria-pressed="false"><span class="ja" lang="ja">ゲーム</span><span class="en" lang="en">Games</span></button><button type="button" data-kind="ai" aria-pressed="false">AI</button><button type="button" data-kind="tool" aria-pressed="false"><span class="ja" lang="ja">ツール</span><span class="en" lang="en">Tools</span></button></div>
+      <div class="grid">
+      <article data-kind="game" data-repo="Mashin">
+        <a class="shot" href="https://yamaguchiteppei.github.io/Mashin/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/mashin.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">真芯</span><span class="en" lang="en">Mashin</span></h3>
+        <p><span class="ja" lang="ja">投球・打撃・守備・走塁から采配まで、自分で操作できる本格3D野球ゲーム。1試合をじっくり戦うほか、ホームラン競争も楽しめます。パソコンでもスマホでも遊べます。</span><span class="en" lang="en">A full 3D baseball game where you pitch, bat, field, run the bases and manage the team. Play a whole game or a home run derby, on a computer or a phone.</span></p>
+        <p class="tech"><span class="ja" lang="ja">Three.js、WebGL、Web Audio API</span><span class="en" lang="en">Three.js, WebGL, Web Audio API</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/Mashin/" target="_blank" rel="noopener"><span class="ja" lang="ja">真芯をひらく</span><span class="en" lang="en">Open Mashin</span></a><a href="https://github.com/yamaguchiteppei/Mashin" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="game" data-repo="Soramichi">
+        <a class="shot" href="https://yamaguchiteppei.github.io/Soramichi/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/soramichi.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">そらみち</span><span class="en" lang="en">Soramichi</span></h3>
+        <p><span class="ja" lang="ja">日本の空を、管制官と飛ぶフライトシミュレータ。実在する21空港と国土地理院の実写地形を舞台に、英語の管制交信をこなしながら離陸から着陸まで飛べます。応答は声でもOK。</span><span class="en" lang="en">A flight simulator over real Japanese terrain. Fly between 21 real airports from takeoff to landing while handling air traffic control in English, by voice if you like.</span></p>
+        <p class="tech"><span class="ja" lang="ja">Three.js、WebGL2、Web Speech API</span><span class="en" lang="en">Three.js, WebGL2, Web Speech API</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/Soramichi/" target="_blank" rel="noopener"><span class="ja" lang="ja">そらみちをひらく</span><span class="en" lang="en">Open Soramichi</span></a><a href="https://github.com/yamaguchiteppei/Soramichi" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p><p class="note"><span class="ja" lang="ja">撮影環境の都合で、地形は通信なしのときの架空の風景です</span><span class="en" lang="en">Shown with the offline fallback terrain</span></p>
+      </article>
+      <article data-kind="game" data-repo="Kuiboshi">
+        <a class="shot" href="https://yamaguchiteppei.github.io/Kuiboshi/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/kuiboshi.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">喰星</span><span class="en" lang="en">Kuiboshi</span></h3>
+        <p><span class="ja" lang="ja">ブラックホールになって星を喰らい、敵のブラックホールを呑み込むアクションゲーム。重力レンズと最大7万粒子の重力シミュレーションを、ライブラリなしの1ファイルで描いています。</span><span class="en" lang="en">Become a black hole, devour stars and swallow your rivals. Gravitational lensing and up to 70,000 GPU particles, written in a single file with no libraries.</span></p>
+        <p class="tech"><span class="ja" lang="ja">WebGL2、GLSL、Web Audio API</span><span class="en" lang="en">WebGL2, GLSL, Web Audio API</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/Kuiboshi/" target="_blank" rel="noopener"><span class="ja" lang="ja">喰星をひらく</span><span class="en" lang="en">Open Kuiboshi</span></a><a href="https://github.com/yamaguchiteppei/Kuiboshi" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="ai" data-repo="kotodama_observatory">
+        <a class="shot" href="https://yamaguchiteppei.github.io/kotodama_observatory/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/kotodama.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">ことだま天文台</span><span class="en" lang="en">Kotodama Observatory</span></h3>
+        <p><span class="ja" lang="ja">言葉を短冊に書いて空へ放つと、AIがその言葉から惑星をひとつ生み出します。地形も、色も、神話も、住人も、音楽も、すべて言葉から決まります。住人とは会話もできます。</span><span class="en" lang="en">Write a few words, release them into the sky, and AI turns them into a 3D planet with its own terrain, myth, music and inhabitants you can talk to.</span></p>
+        <p class="tech"><span class="ja" lang="ja">TypeScript、Three.js、Gemini API</span><span class="en" lang="en">TypeScript, Three.js, Gemini API</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/kotodama_observatory/" target="_blank" rel="noopener"><span class="ja" lang="ja">ことだま天文台をひらく</span><span class="en" lang="en">Open Kotodama Observatory</span></a><a href="https://github.com/yamaguchiteppei/kotodama_observatory" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="tool" data-repo="Seido_Navi">
+        <a class="shot" href="https://yamaguchiteppei.github.io/Seido_Navi/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/seido.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">制度ナビ</span><span class="en" lang="en">Seido Navi</span></h3>
+        <p><span class="ja" lang="ja">あてはまる状況を選ぶと、使えるかもしれない給付金・手当・免除と公式窓口が見つかります。金額と条件は公式ページと毎日自動で照合します。</span><span class="en" lang="en">Pick what applies to you and find benefits, allowances and exemptions you may be able to use in Japan. Amounts are checked against official pages every day.</span></p>
+        <p class="tech"><span class="ja" lang="ja">HTML、JavaScript</span><span class="en" lang="en">HTML, JavaScript</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/Seido_Navi/" target="_blank" rel="noopener"><span class="ja" lang="ja">制度ナビをひらく</span><span class="en" lang="en">Open Seido Navi</span></a><a href="https://github.com/yamaguchiteppei/Seido_Navi" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="ai" data-repo="Emotion_Prediction_from_NewsArticles">
+        <a class="shot" href="https://yamaguchiteppei.github.io/Emotion_Prediction_from_NewsArticles/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/emotion.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">読者100人の気持ち</span><span class="en" lang="en">100 Readers</span></h3>
+        <p><span class="ja" lang="ja">ニュース記事を入力すると、読者100人が抱く感情の内訳をLLMが推測します。研究テーマにも近いアプリです。</span><span class="en" lang="en">Paste a news article and an LLM estimates how 100 readers would feel about it. Close to my research topic.</span></p>
+        <p class="tech"><span class="ja" lang="ja">JavaScript、LLM API</span><span class="en" lang="en">JavaScript, LLM APIs</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/Emotion_Prediction_from_NewsArticles/" target="_blank" rel="noopener"><span class="ja" lang="ja">読者100人の気持ちをひらく</span><span class="en" lang="en">Open 100 Readers</span></a><a href="https://github.com/yamaguchiteppei/Emotion_Prediction_from_NewsArticles" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="ai" data-repo="AI_Onayami_Soudanshitsu">
+        <a class="shot" href="https://yamaguchiteppei.github.io/AI_Onayami_Soudanshitsu/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/onayami.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">AIお悩み相談室</span><span class="en" lang="en">AI Listening Room</span></h3>
+        <p><span class="ja" lang="ja">ブラウザの中だけで動く小さなAIに、悩みを話せる部屋。書いた内容はどこにも送られません。</span><span class="en" lang="en">Talk through a worry with a small AI that runs entirely in your browser. Nothing you write is sent anywhere.</span></p>
+        <p class="tech"><span class="ja" lang="ja">WebGPU、WebLLM</span><span class="en" lang="en">WebGPU, WebLLM</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/AI_Onayami_Soudanshitsu/" target="_blank" rel="noopener"><span class="ja" lang="ja">AIお悩み相談室をひらく</span><span class="en" lang="en">Open AI Listening Room</span></a><a href="https://github.com/yamaguchiteppei/AI_Onayami_Soudanshitsu" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="game" data-repo="usotsuki_web">
+        <a class="shot" href="https://yamaguchiteppei.github.io/usotsuki_web/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/usotsuki.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">ウソつきは誰だ</span><span class="en" lang="en">Who Is the Liar?</span></h3>
+        <p><span class="ja" lang="ja">スマホ1台を回して3〜8人で遊ぶパーティーゲーム。正体発表では、ウソつきの鼻が伸びます。</span><span class="en" lang="en">A party game for 3 to 8 people sharing one phone. At the reveal, the liar’s nose grows.</span></p>
+        <p class="tech"><span class="ja" lang="ja">HTML、JavaScript</span><span class="en" lang="en">HTML, JavaScript</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/usotsuki_web/" target="_blank" rel="noopener"><span class="ja" lang="ja">ウソつきは誰だをひらく</span><span class="en" lang="en">Open Who Is the Liar?</span></a><a href="https://github.com/yamaguchiteppei/usotsuki_web" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="game" data-repo="stardrift">
+        <a class="shot" href="https://yamaguchiteppei.github.io/stardrift/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/stardrift.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">STARDRIFT</span><span class="en" lang="en">STARDRIFT</span></h3>
+        <p><span class="ja" lang="ja">星を集め、隕石をかわす60秒の宇宙サバイバル。ダッシュで隕石を壊し、機体を強化して進みます。</span><span class="en" lang="en">A 60-second space survival game. Collect stars, dash through meteors and upgrade your ship.</span></p>
+        <p class="tech"><span class="ja" lang="ja">Canvas 2D、Web Audio API</span><span class="en" lang="en">Canvas 2D, Web Audio API</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/stardrift/" target="_blank" rel="noopener"><span class="ja" lang="ja">STARDRIFTをひらく</span><span class="en" lang="en">Open STARDRIFT</span></a><a href="https://github.com/yamaguchiteppei/stardrift" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="game" data-repo="twilight_forest">
+        <a class="shot" href="https://yamaguchiteppei.github.io/twilight_forest/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/twilight.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">Twilight Forest</span><span class="en" lang="en">Twilight Forest</span></h3>
+        <p><span class="ja" lang="ja">魔物が潜む黄昏の森を駆け抜ける横スクロールアクション。チームで開発しました。</span><span class="en" lang="en">A side-scrolling adventure through a forest full of monsters. Built as a team.</span></p>
+        <p class="tech"><span class="ja" lang="ja">Processing、チーム開発</span><span class="en" lang="en">Processing, team project</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/twilight_forest/" target="_blank" rel="noopener"><span class="ja" lang="ja">Twilight Forestをひらく</span><span class="en" lang="en">Open Twilight Forest</span></a><a href="https://github.com/yamaguchiteppei/twilight_forest" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="game" data-repo="mini-game-lab">
+        <a class="shot" href="https://yamaguchiteppei.github.io/mini-game-lab/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/minigame.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">MINI GAME LAB</span><span class="en" lang="en">MINI GAME LAB</span></h3>
+        <p><span class="ja" lang="ja">過去の自分が敵になる「PAST ME」など、シンプルなルールで駆け引きを楽しむ4本のゲーム集。</span><span class="en" lang="en">Four small games with simple rules, including PAST ME, where your own past moves chase you.</span></p>
+        <p class="tech"><span class="ja" lang="ja">JavaScript</span><span class="en" lang="en">JavaScript</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/mini-game-lab/" target="_blank" rel="noopener"><span class="ja" lang="ja">MINI GAME LABをひらく</span><span class="en" lang="en">Open MINI GAME LAB</span></a><a href="https://github.com/yamaguchiteppei/mini-game-lab" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="game" data-repo="memory-tic-tac-toe">
+        <a class="shot" href="https://yamaguchiteppei.github.io/memory-tic-tac-toe/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/memory.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">MEMORY ○×</span><span class="en" lang="en">MEMORY Tic-Tac-Toe</span></h3>
+        <p><span class="ja" lang="ja">置いた駒が見えなくなり、やがて消える三目並べ。記憶力が勝負を分けます。</span><span class="en" lang="en">Tic-tac-toe where your pieces turn invisible, then vanish. Memory decides the winner.</span></p>
+        <p class="tech"><span class="ja" lang="ja">JavaScript</span><span class="en" lang="en">JavaScript</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/memory-tic-tac-toe/" target="_blank" rel="noopener"><span class="ja" lang="ja">MEMORY ○×をひらく</span><span class="en" lang="en">Open MEMORY Tic-Tac-Toe</span></a><a href="https://github.com/yamaguchiteppei/memory-tic-tac-toe" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      <article data-kind="tool" data-repo="hit-and-blow-solver">
+        <a class="shot" href="https://yamaguchiteppei.github.io/hit-and-blow-solver/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/works/hitblow.webp" width="900" height="563" alt="" loading="lazy"></a>
+        <h3><span class="ja" lang="ja">Hit &amp; Blow Solver</span><span class="en" lang="en">Hit &amp; Blow Solver</span></h3>
+        <p><span class="ja" lang="ja">4桁の数当てゲームで、次に答えるべき数字を計算するツール。ミニマックス法で候補を絞ります。</span><span class="en" lang="en">Works out your next guess in the 4-digit number game, narrowing candidates with a minimax strategy.</span></p>
+        <p class="tech"><span class="ja" lang="ja">Python、JavaScript、PWA</span><span class="en" lang="en">Python, JavaScript, PWA</span></p>
+        <p class="go"><a class="open" href="https://yamaguchiteppei.github.io/hit-and-blow-solver/" target="_blank" rel="noopener"><span class="ja" lang="ja">Hit &amp; Blow Solverをひらく</span><span class="en" lang="en">Open Hit &amp; Blow Solver</span></a><a href="https://github.com/yamaguchiteppei/hit-and-blow-solver" target="_blank" rel="noopener"><span class="ja" lang="ja">コードを見る</span><span class="en" lang="en">View code</span></a></p>
+      </article>
+      </div>
+    </div>
+    <div class="wrap client">
+      <div class="demo">
+        <div class="seats"><button type="button" aria-pressed="false" aria-label="Seat 1"></button><button type="button" aria-pressed="true" aria-label="Seat 2"></button><button type="button" aria-pressed="false" aria-label="Seat 3"></button><button type="button" aria-pressed="false" aria-label="Seat 4"></button><button type="button" aria-pressed="true" aria-label="Seat 5"></button><button type="button" aria-pressed="false" aria-label="Seat 6"></button><button type="button" aria-pressed="true" aria-label="Seat 7"></button><button type="button" aria-pressed="false" aria-label="Seat 8"></button><button type="button" aria-pressed="false" aria-label="Seat 9"></button><button type="button" aria-pressed="true" aria-label="Seat 10"></button><button type="button" aria-pressed="false" aria-label="Seat 11"></button><button type="button" aria-pressed="false" aria-label="Seat 12"></button></div>
+        <p aria-live="polite"><span class="ja" lang="ja">空席</span><span class="en" lang="en">Available</span> <b class="free">8</b> / 12</p>
+        <small><span class="ja" lang="ja">イメージです（実際の画面ではありません）。席を押せます。</span><span class="en" lang="en">Illustration only, not the actual system. Tap a seat.</span></small>
+      </div>
+      <div>
+        <h3><span class="ja" lang="ja">四国電力座席管理システム</span><span class="en" lang="en">Seat Management System for Shikoku Electric Power</span></h3>
+        <p><span class="ja" lang="ja">フリーアドレス環境における社員の座席利用状況の可視化・予約管理を行うWebアプリケーションの開発。</span><span class="en" lang="en">A web application that visualizes seat usage and manages reservations in a hot-desking office.</span></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <h3 class="repos-title"><span class="ja" lang="ja">そのほかのリポジトリ</span><span class="en" lang="en">Other repositories</span></h3>
+      <p class="synced" hidden><span class="ja" lang="ja">GitHubから自動で更新しています。最終更新 </span><span class="en" lang="en">Updated automatically from GitHub. Last push </span><time></time></p>
+      <ul class="repos">
+        <li data-repo="Slide_Library"><a href="https://github.com/yamaguchiteppei/Slide_Library" target="_blank" rel="noopener">Slide_Library</a><p><span class="ja" lang="ja">PDFやPowerPointをページ単位で検索し、過去の資料を再利用するためのプラットフォーム（開発中）</span><span class="en" lang="en">A platform for searching PDFs and slides page by page, so past material can be reused (in progress)</span></p><p class="tech"><span class="ja" lang="ja">React、TypeScript、FastAPI</span><span class="en" lang="en">React, TypeScript, FastAPI</span></p></li>
+        <li data-repo="nlp100knock2025"><a href="https://github.com/yamaguchiteppei/nlp100knock2025" target="_blank" rel="noopener">nlp100knock2025</a><p><span class="ja" lang="ja">言語処理100本ノック2025。正規表現や形態素解析から、LLMの調整まで</span><span class="en" lang="en">My solutions to the NLP 100 Exercise 2025, from regular expressions to tuning language models</span></p><p class="tech"><span class="ja" lang="ja">Python、PyTorch</span><span class="en" lang="en">Python, PyTorch</span></p></li>
+        <li data-repo="yuzurin"><a href="https://github.com/yamaguchiteppei/yuzurin" target="_blank" rel="noopener">yuzurin</a><p><span class="ja" lang="ja">愛媛大学の学生が教科書を譲り合うWebアプリのプロトタイプ</span><span class="en" lang="en">Prototype of a web app for Ehime University students to pass on textbooks</span></p><p class="tech"><span class="ja" lang="ja">JavaScript、PHP</span><span class="en" lang="en">JavaScript, PHP</span></p></li>
+        <li data-repo="PBL2_TeamB"><a href="https://github.com/yamaguchiteppei/PBL2_TeamB" target="_blank" rel="noopener">PBL2_TeamB</a><p><span class="ja" lang="ja">授業のチーム開発（PBL）でつくった、教科書の出品・メッセージアプリ</span><span class="en" lang="en">Textbook listing and messaging app built as a team in a project-based course</span></p><p class="tech"><span class="ja" lang="ja">PHP、MySQL</span><span class="en" lang="en">PHP, MySQL</span></p></li>
+        <li data-repo="homepage"><a href="https://github.com/yamaguchiteppei/homepage" target="_blank" rel="noopener">homepage</a><p><span class="ja" lang="ja">このサイトのソースコード</span><span class="en" lang="en">Source code of this site</span></p><p class="tech"><span class="ja" lang="ja">HTML、CSS、JavaScript</span><span class="en" lang="en">HTML, CSS, JavaScript</span></p></li>
+      </ul>
+      <p class="more"><a class="btn" href="https://github.com/yamaguchiteppei?tab=repositories" target="_blank" rel="noopener"><span class="ja" lang="ja">GitHubですべて見る</span><span class="en" lang="en">See all on GitHub</span></a></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2><span class="ja" lang="ja">連絡先</span><span class="en" lang="en">Contact</span></h2>
       <p><span class="ja" lang="ja">研究や開発に関するご連絡は、こちらからお願いします。</span><span class="en" lang="en">For inquiries about research or development, please email me.</span></p>
       <a class="mail" href="mailto:yamaguchi@ai.cs.ehime-u.ac.jp">yamaguchi@ai.cs.ehime-u.ac.jp</a>
-      <p><button type="button" class="btn copy" data-mail="yamaguchi@ai.cs.ehime-u.ac.jp"><span class="ja" lang="ja">アドレスをコピー</span><span class="en" lang="en">Copy address</span></button> <span class="status" role="status"></span></p>
+      <p><button type="button" class="btn solid copy" data-mail="yamaguchi@ai.cs.ehime-u.ac.jp"><span class="ja" lang="ja">アドレスをコピー</span><span class="en" lang="en">Copy address</span></button><a class="btn" href="https://github.com/yamaguchiteppei" target="_blank" rel="noopener">GitHub</a> <span class="status" role="status"></span></p>
     </div>
   </section>
 </main>
-
-<footer class="site-footer"><p>&copy; 2026 Teppei Yamaguchi</p><a href="#home">Back to top ↑</a></footer>
+<footer><div class="wrap"><span>&copy; 2026 Teppei Yamaguchi</span><a href="#home"><span class="ja" lang="ja">先頭へ戻る</span><span class="en" lang="en">Back to top</span></a></div></footer>
 <script src="script.js"></script>
 </body>
 </html>
