@@ -83,7 +83,7 @@
   }
   let colors = [];
   function readColors() {
-    const s = getComputedStyle(root);
+    const s = getComputedStyle(box);
     colors = ['--eye', '--face1', '--face2', '--face3', '--face4', '--face5'].map(v => s.getPropertyValue(v).trim());
   }
   let since = 9;

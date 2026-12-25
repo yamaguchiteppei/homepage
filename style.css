@@ -50,7 +50,9 @@ nav a:hover, nav a.active { border-color: currentColor; }
 
 /* 最初の画面 */
 .hero { background: var(--sun); color: var(--on-sun); }
-.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px 56px; align-items: center; min-height: calc(100svh - 64px); padding-block: 16px 40px; }
+.hero .wrap { display: grid; grid-template: "name face" auto "text face" auto / minmax(0, 1.25fr) minmax(0, 1fr); align-content: center; gap: 0 64px; min-height: calc(100svh - 64px); padding-block: 16px 48px; }
+.hero h1 { grid-area: name; align-self: end; } .hero .intro { grid-area: text; }
+.hero .face { grid-area: face; align-self: center; justify-self: center; width: min(100%, 62svh); min-width: min(100%, 340px); border-radius: 999px 999px 16px 16px; }
 .hero h1 { font-size: clamp(4.4rem, 12.5vw, 11rem); line-height: 1; letter-spacing: -.03em; margin-left: -.05em; }
 html[lang="en"] .hero h1 { font-size: clamp(3rem, 7.4vw, 6.4rem); }
 .hero .lead { margin-top: 24px; max-width: 26em; }
@@ -58,7 +60,7 @@ html[lang="en"] .hero h1 { font-size: clamp(3rem, 7.4vw, 6.4rem); }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .hero .solid, #contact .solid { background: var(--on-sun); color: var(--sun); border-color: var(--on-sun); }
 .stage { text-align: center; }
-canvas { display: block; width: 100%; max-width: min(600px, 66svh); aspect-ratio: 1; margin-inline: auto; touch-action: pan-y; }
+canvas { display: block; width: 100%; max-width: 480px; aspect-ratio: 1; margin-inline: auto; touch-action: pan-y; }
 .caption { min-height: 1.85em; font-weight: 700; }
 .shapes { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; margin-top: 8px; }
 .shapes button, .filter button { min-height: 44px; padding: 4px 16px; border-radius: 99px; font-weight: 700; font-size: .92rem; }
@@ -66,7 +68,7 @@ canvas { display: block; width: 100%; max-width: min(600px, 66svh); aspect-ratio
 .shapes button[aria-pressed="true"] { background: var(--on-sun); color: var(--sun); }
 
 /* プロフィール */
-.about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 72px; align-items: center; padding-block: 112px; }
+.about { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 16px 72px; padding-block: 96px; }
 .about .lead { margin-bottom: 16px; }
 
 /* 作品 */
@@ -102,13 +104,17 @@ canvas { display: block; width: 100%; max-width: min(600px, 66svh); aspect-ratio
 
 /* 研究 */
 #research { background: var(--deep); color: var(--on-deep); padding-block: 104px; }
-.paper h3 { font-size: clamp(1.9rem, 4.6vw, 3.8rem); margin-bottom: 16px; }
+.paper h3 { font-size: clamp(1.75rem, 3.4vw, 2.8rem); margin-bottom: 16px; }
 .paper h3 small { font-size: .95rem; font-weight: 500; }
 .paper .venue { color: inherit; opacity: .85; margin-top: 8px; }
 
 .related { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 28px 56px; align-items: center; margin-top: 72px; padding-top: 48px; border-top: 1px solid currentColor; }
 .related img { border-radius: 6px; }
 .related h3 { font-size: clamp(1.3rem, 2.2vw, 1.7rem); margin-bottom: 8px; }
+
+.paper { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px 64px; align-items: center; }
+#research .stage { --sun: var(--deep); --on-sun: var(--on-deep); }
+:root[data-theme="dark"] #research .stage { --face1: #ffffff; }
 
 /* 受賞 */
 #awards { background: var(--sun); color: var(--on-sun); padding-block: 104px; }
@@ -142,18 +148,17 @@ footer .wrap { display: flex; justify-content: space-between; }
   .js nav.open { display: flex; }
   nav a.active { border-color: transparent; }
   html:not(.js) header { flex-wrap: wrap; }
-  .hero .wrap, .about, .acts, .certs, .related, .works-top .wrap { grid-template-columns: minmax(0, 1fr); }
-  .hero .wrap { min-height: 0; }
-  .hero h1 br { display: none; }
-  html[lang="en"] .hero h1 br { display: inline; }
-  .hero h1 { font-size: clamp(3.6rem, 21vw, 9rem); }
+  .about, .paper, .acts, .certs, .related, .works-top .wrap { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap { min-height: 0; grid-template: "name face" auto "text text" auto / minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 20px; padding-block: 20px 48px; }
+  .hero h1 { align-self: center; }
+  .hero .face { min-width: 0; width: 100%; max-width: 340px; }
+  .hero h1 { font-size: clamp(3.6rem, 23vw, 11rem); }
+  html[lang="en"] .hero h1 { font-size: clamp(1.7rem, 8.6vw, 5rem); }
   .hero .lead { margin-top: 16px; }
   .cta { margin-top: 18px; }
-  .hero canvas { max-width: min(460px, 52svh); }
   .about { padding-block: 72px; }
   #awards, #activities { padding-block: 72px; }
   #certs { padding-top: 72px; }
-  .about img { max-width: 420px; }
   .repos li { grid-template-columns: minmax(0, 1fr); }
   #research, #contact { padding-block: 72px; }
 }
