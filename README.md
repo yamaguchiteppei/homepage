@@ -31,6 +31,9 @@
   - 第29期修了生
 
 ## 活動実績・その他
+- 2026年12月　**オープンソース [jaconv](https://github.com/ikegami-yukino/jaconv) への貢献**
+  - 変換対象外の文字を ignore に指定するとエラーになる不具合の修正を提案し、[プルリクエスト](https://github.com/ikegami-yukino/jaconv/pull/56)が採用
+
 - 2023年3月　兵庫県西宮市立西宮高等学校 卒業
 
 - 2025年3月 **[海外ビジネス実践プログラム「武者修行プログラム」2025春セブターム](https://mushashugyo.jp/)** **売上特別賞受賞**

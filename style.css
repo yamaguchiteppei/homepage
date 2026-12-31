@@ -132,7 +132,7 @@ canvas { display: block; width: 100%; max-width: 480px; aspect-ratio: 1; margin-
 
 /* 活動 */
 #activities { padding-block: 104px; }
-.acts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; margin-top: 24px; }
+.acts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; margin-top: 24px; }
 .acts h3 { font-size: 1.2rem; margin-bottom: 8px; }
 
 /* 連絡先 */
