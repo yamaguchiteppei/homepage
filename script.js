@@ -190,12 +190,6 @@
     $$('.grid article').forEach(a => { a.hidden = b.dataset.kind !== 'all' && a.dataset.kind !== b.dataset.kind; });
   });
 
-  // ---- 座席のデモ ----
-  $$('.seats button').forEach(b => b.onclick = () => {
-    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
-    $('.free').textContent = $$('.seats button[aria-pressed="false"]').length;
-  });
-
   // ---- メールアドレスのコピー ----
   $('.copy').onclick = async (e) => {
     const en = root.lang === 'en';
