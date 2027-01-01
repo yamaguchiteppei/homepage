@@ -31,6 +31,9 @@
   - 第29期修了生
 
 ## 活動実績・その他
+- 2027年1月　**オープンソース [Janome](https://github.com/mocobeta/janome) への貢献**
+  - コマンドで入力の文字コードを指定しても無視される不具合の修正を提案し、[プルリクエスト](https://github.com/mocobeta/janome/pull/195)が採用
+
 - 2026年12月　**オープンソース [jaconv](https://github.com/ikegami-yukino/jaconv) への貢献**
   - 変換対象外の文字を ignore に指定するとエラーになる不具合の修正を提案し、[プルリクエスト](https://github.com/ikegami-yukino/jaconv/pull/56)が採用
 
